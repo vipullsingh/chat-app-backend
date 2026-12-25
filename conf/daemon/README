@@ -1,0 +1,22 @@
+### Configure daemon for go build
+
+
+# To reload daemon to pick new service file 
+sudo systemctl daemon-reload
+
+# To enable 
+sudo systemctl enable chatapp.service
+
+# To start
+sudo systemctl start chatapp.service
+
+# To check status
+sudo systemctl status chatapp.service
+
+# To restart
+sudo systemctl restart chatapp.service
+
+
+
+# logging
+journalctl -u chatapp.service -f

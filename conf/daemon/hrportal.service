@@ -1,0 +1,15 @@
+#/etc/systemd/system/chatapp.service
+[Unit]
+Description=vibify APIs
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/chatapp
+User=www-data
+Group=www-data
+Restart=always
+# EnvironmentFile (Optional) - if you have environment variables in a file
+# EnvironmentFile=/etc/myapp.env
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,7 @@
+### Deployment steps
+
+- Build your Go binary (chatapp).
+- Move it to /usr/local/bin.
+- Create a systemd service file if not exists (/etc/systemd/system/chatapp.service).
+- Enable if not and start the service.
+- Check logs with journalctl.
